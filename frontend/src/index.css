@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #020617;
+    color: #e2e8f0;
+  }
+}
+
+@layer components {
+
+  .cyber-card {
+    background-color: #0f172a;
+    border: 1px solid rgba(0,240,255,0.2);
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s;
+  }
+
+  .cyber-card:hover {
+    background-color: #1e293b;
+    border-color: rgba(0,240,255,0.5);
+  }
+
+  .cyber-button {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .cyber-button-primary {
+    background-color: #00f0ff;
+    color: #020617;
+  }
+
+  .cyber-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #020617;
+    border: 1px solid #64748b;
+    color: white;
+  }
+
+}
